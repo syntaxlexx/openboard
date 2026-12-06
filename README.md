@@ -100,9 +100,9 @@ Desktop development with C++ workload and the Windows SDK. Run these commands fr
 Developer PowerShell at the repository root.
 
 
-#### How to Install Only the Build Tools
+### How to Install Only the Build Tools
 You can install them using either the official installer or the Windows terminal:
-##### Option 1: Via the Official Website
+#### Option 1: Via the Official Website
 1. Go to the [Visual Studio Downloads page](https://visualstudio.microsoft.com/downloads/).
 2. Scroll down to the **All Downloads** section and expand **Tools for Visual Studio**.
 3. Click **Download** next to **Build Tools for Visual Studio**.
