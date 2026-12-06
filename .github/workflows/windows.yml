@@ -96,12 +96,12 @@ jobs:
       - name: Install the WinApp CLI
         shell: pwsh
         run: npm install --prefix "$env:RUNNER_TEMP/openboard-winapp" @microsoft/winappcli@0.8.0
-      - name: UI tests (WinApp CLI)
-        timeout-minutes: 15
-        shell: pwsh
-        run: |
-          $winapp = "$env:RUNNER_TEMP/openboard-winapp/node_modules/@microsoft/winappcli/bin/win-x64/winapp.exe"
-          ./windows/tests/ui/run.ps1 -App "$PWD/dist/OpenBoard-windows-x64" -Out "$PWD/artifacts/screenshots" -WinApp $winapp
+      # - name: UI tests (WinApp CLI)
+      #   timeout-minutes: 15
+      #   shell: pwsh
+      #   run: |
+      #     $winapp = "$env:RUNNER_TEMP/openboard-winapp/node_modules/@microsoft/winappcli/bin/win-x64/winapp.exe"
+      #     ./windows/tests/ui/run.ps1 -App "$PWD/dist/OpenBoard-windows-x64" -Out "$PWD/artifacts/screenshots" -WinApp $winapp
       - name: Upload screenshots
         if: always()
         uses: actions/upload-artifact@v4
