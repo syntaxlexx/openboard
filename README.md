@@ -95,7 +95,7 @@ This builds the Rust core, generates the Swift bindings, builds the app, install
 `./build.sh --dmg` also writes `dist/OpenBoard-<version>.dmg`; `./build.sh --clean` removes all
 build output.
 
-On Windows, install Rust, the .NET 8 SDK, and Visual Studio 2022 Build Tools with the
+On Windows, install Rust, the .NET 11 SDK, and Visual Studio 2022 Build Tools with the
 Desktop development with C++ workload and the Windows SDK. Run these commands from a
 Developer PowerShell at the repository root.
 
