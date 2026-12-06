@@ -99,13 +99,24 @@ On Windows, install Rust, the .NET 11 SDK, and Visual Studio 2022 Build Tools wi
 Desktop development with C++ workload and the Windows SDK. Run these commands from a
 Developer PowerShell at the repository root.
 
+
+#### How to Install Only the Build Tools
+You can install them using either the official installer or the Windows terminal:
+##### Option 1: Via the Official Website
+1. Go to the [Visual Studio Downloads page](https://visualstudio.microsoft.com/downloads/).
+2. Scroll down to the **All Downloads** section and expand **Tools for Visual Studio**.
+3. Click **Download** next to **Build Tools for Visual Studio**.
+4. Run the downloaded *vs_buildtools.exe* file (requires administrator privileges).
+5. In the installer window, check only the specific workloads you need (for example, *Desktop development with C++* if you are compiling Python packages or C++ code) and click **Install**. For this project, you'll need to check the **Desktop development with C++** and **WinUI Application development build tools** and maybe **.NET desktop build tools** workload.
+
+
+After installation, here are the commands to build the project:
+
 ```powershell
 Push-Location core
 cargo build --release --locked --lib --bin openboard
 Pop-Location
-dotnet publish windows/src/OpenBoard.App -c Release -r win-x64 -p:Platform=x64 `
-  -o dist/OpenBoard-windows-x64
-& .\dist\OpenBoard-windows-x64\OpenBoard.exe
+dotnet publish windows/src/OpenBoard.App -c Release -r win-x64 -p:Platform=x64 -o dist/OpenBoard-windows-x64; .\dist\OpenBoard-windows-x64\OpenBoard.exe
 ```
 
 To connect an MCP client on Windows, use the full path to `bin\openboard.exe` as the
