@@ -95,14 +95,16 @@ This builds the Rust core, generates the Swift bindings, builds the app, install
 `./build.sh --dmg` also writes `dist/OpenBoard-<version>.dmg`; `./build.sh --clean` removes all
 build output.
 
+### Windows
+---
 On Windows, install Rust, the .NET 11 SDK, and Visual Studio 2022 Build Tools with the
 Desktop development with C++ workload and the Windows SDK. Run these commands from a
 Developer PowerShell at the repository root.
 
 
-### How to Install Only the Build Tools
+#### How to Install Only the Build Tools
 You can install them using either the official installer or the Windows terminal:
-#### Option 1: Via the Official Website
+##### Option 1: Via the Official Website
 1. Go to the [Visual Studio Downloads page](https://visualstudio.microsoft.com/downloads/).
 2. Scroll down to the **All Downloads** section and expand **Tools for Visual Studio**.
 3. Click **Download** next to **Build Tools for Visual Studio**.
